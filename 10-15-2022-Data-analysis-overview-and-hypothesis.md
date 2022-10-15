@@ -10,6 +10,7 @@ Understand the evolution from 1995 to 2022 of database creations and discontinua
 **Methods** : TO CONFIRM/DISPROVE THE HYPOTHESIS, THE TEAM SEPARATED THE THE PUBLICATIONS BY YEAR AND TALLIED THE NUMBER OF PUBLICATIONS
 
 **Potential visualizations**: Line plot
+                              
 
 2. What is the evolution over time of the number of databases discontinued each year?
 
